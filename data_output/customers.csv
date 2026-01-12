@@ -1,0 +1,201 @@
+CustomerID,CompanyName,ContactName,City,Country,Segment
+1,CustomerCompany-1,Contact-1,City-21,United States,Consumer
+2,CustomerCompany-2,Contact-2,City-20,United States,Corporate
+3,CustomerCompany-3,Contact-3,City-42,United States,Corporate
+4,CustomerCompany-4,Contact-4,City-26,United States,Corporate
+5,CustomerCompany-5,Contact-5,City-34,United States,Home Office
+6,CustomerCompany-6,Contact-6,City-42,United States,Consumer
+7,CustomerCompany-7,Contact-7,City-20,United States,Home Office
+8,CustomerCompany-8,Contact-8,City-15,United States,Corporate
+9,CustomerCompany-9,Contact-9,City-37,United States,Home Office
+10,CustomerCompany-10,Contact-10,City-3,United States,Home Office
+11,CustomerCompany-11,Contact-11,City-12,United States,Corporate
+12,CustomerCompany-12,Contact-12,City-19,United States,Home Office
+13,CustomerCompany-13,Contact-13,City-28,United States,Consumer
+14,CustomerCompany-14,Contact-14,City-30,United States,Home Office
+15,CustomerCompany-15,Contact-15,City-47,United States,Corporate
+16,CustomerCompany-16,Contact-16,City-28,United States,Home Office
+17,CustomerCompany-17,Contact-17,City-30,United States,Corporate
+18,CustomerCompany-18,Contact-18,City-37,United States,Consumer
+19,CustomerCompany-19,Contact-19,City-32,United States,Home Office
+20,CustomerCompany-20,Contact-20,City-33,United States,Consumer
+21,CustomerCompany-21,Contact-21,City-23,United States,Consumer
+22,CustomerCompany-22,Contact-22,City-41,United States,Consumer
+23,CustomerCompany-23,Contact-23,City-36,United States,Corporate
+24,CustomerCompany-24,Contact-24,City-41,United States,Consumer
+25,CustomerCompany-25,Contact-25,City-44,United States,Consumer
+26,CustomerCompany-26,Contact-26,City-39,United States,Consumer
+27,CustomerCompany-27,Contact-27,City-47,United States,Home Office
+28,CustomerCompany-28,Contact-28,City-47,United States,Corporate
+29,CustomerCompany-29,Contact-29,City-2,United States,Home Office
+30,CustomerCompany-30,Contact-30,City-30,United States,Consumer
+31,CustomerCompany-31,Contact-31,City-34,United States,Consumer
+32,CustomerCompany-32,Contact-32,City-35,United States,Home Office
+33,CustomerCompany-33,Contact-33,City-36,United States,Corporate
+34,CustomerCompany-34,Contact-34,City-12,United States,Home Office
+35,CustomerCompany-35,Contact-35,City-18,United States,Corporate
+36,CustomerCompany-36,Contact-36,City-12,United States,Corporate
+37,CustomerCompany-37,Contact-37,City-40,United States,Corporate
+38,CustomerCompany-38,Contact-38,City-43,United States,Consumer
+39,CustomerCompany-39,Contact-39,City-31,United States,Consumer
+40,CustomerCompany-40,Contact-40,City-11,United States,Corporate
+41,CustomerCompany-41,Contact-41,City-42,United States,Home Office
+42,CustomerCompany-42,Contact-42,City-8,United States,Corporate
+43,CustomerCompany-43,Contact-43,City-11,United States,Consumer
+44,CustomerCompany-44,Contact-44,City-7,United States,Home Office
+45,CustomerCompany-45,Contact-45,City-30,United States,Home Office
+46,CustomerCompany-46,Contact-46,City-15,United States,Consumer
+47,CustomerCompany-47,Contact-47,City-47,United States,Home Office
+48,CustomerCompany-48,Contact-48,City-6,United States,Corporate
+49,CustomerCompany-49,Contact-49,City-13,United States,Home Office
+50,CustomerCompany-50,Contact-50,City-27,United States,Home Office
+51,CustomerCompany-51,Contact-51,City-7,United States,Home Office
+52,CustomerCompany-52,Contact-52,City-38,United States,Home Office
+53,CustomerCompany-53,Contact-53,City-11,United States,Home Office
+54,CustomerCompany-54,Contact-54,City-36,United States,Corporate
+55,CustomerCompany-55,Contact-55,City-34,United States,Consumer
+56,CustomerCompany-56,Contact-56,City-10,United States,Home Office
+57,CustomerCompany-57,Contact-57,City-14,United States,Home Office
+58,CustomerCompany-58,Contact-58,City-4,United States,Corporate
+59,CustomerCompany-59,Contact-59,City-24,United States,Home Office
+60,CustomerCompany-60,Contact-60,City-28,United States,Home Office
+61,CustomerCompany-61,Contact-61,City-34,United States,Home Office
+62,CustomerCompany-62,Contact-62,City-43,United States,Consumer
+63,CustomerCompany-63,Contact-63,City-45,United States,Home Office
+64,CustomerCompany-64,Contact-64,City-16,United States,Corporate
+65,CustomerCompany-65,Contact-65,City-33,United States,Corporate
+66,CustomerCompany-66,Contact-66,City-17,United States,Home Office
+67,CustomerCompany-67,Contact-67,City-46,United States,Corporate
+68,CustomerCompany-68,Contact-68,City-25,United States,Consumer
+69,CustomerCompany-69,Contact-69,City-17,United States,Corporate
+70,CustomerCompany-70,Contact-70,City-39,United States,Consumer
+71,CustomerCompany-71,Contact-71,City-44,United States,Corporate
+72,CustomerCompany-72,Contact-72,City-21,United States,Home Office
+73,CustomerCompany-73,Contact-73,City-32,United States,Home Office
+74,CustomerCompany-74,Contact-74,City-22,United States,Corporate
+75,CustomerCompany-75,Contact-75,City-18,United States,Consumer
+76,CustomerCompany-76,Contact-76,City-1,United States,Corporate
+77,CustomerCompany-77,Contact-77,City-10,United States,Consumer
+78,CustomerCompany-78,Contact-78,City-37,United States,Home Office
+79,CustomerCompany-79,Contact-79,City-14,United States,Corporate
+80,CustomerCompany-80,Contact-80,City-23,United States,Home Office
+81,CustomerCompany-81,Contact-81,City-36,United States,Corporate
+82,CustomerCompany-82,Contact-82,City-10,United States,Home Office
+83,CustomerCompany-83,Contact-83,City-20,United States,Home Office
+84,CustomerCompany-84,Contact-84,City-36,United States,Home Office
+85,CustomerCompany-85,Contact-85,City-21,United States,Consumer
+86,CustomerCompany-86,Contact-86,City-24,United States,Corporate
+87,CustomerCompany-87,Contact-87,City-43,United States,Corporate
+88,CustomerCompany-88,Contact-88,City-42,United States,Consumer
+89,CustomerCompany-89,Contact-89,City-46,United States,Home Office
+90,CustomerCompany-90,Contact-90,City-33,United States,Corporate
+91,CustomerCompany-91,Contact-91,City-38,United States,Consumer
+92,CustomerCompany-92,Contact-92,City-32,United States,Home Office
+93,CustomerCompany-93,Contact-93,City-22,United States,Consumer
+94,CustomerCompany-94,Contact-94,City-46,United States,Corporate
+95,CustomerCompany-95,Contact-95,City-2,United States,Corporate
+96,CustomerCompany-96,Contact-96,City-28,United States,Home Office
+97,CustomerCompany-97,Contact-97,City-14,United States,Home Office
+98,CustomerCompany-98,Contact-98,City-12,United States,Home Office
+99,CustomerCompany-99,Contact-99,City-14,United States,Home Office
+100,CustomerCompany-100,Contact-100,City-18,United States,Consumer
+101,CustomerCompany-101,Contact-101,City-9,United States,Consumer
+102,CustomerCompany-102,Contact-102,City-47,United States,Home Office
+103,CustomerCompany-103,Contact-103,City-38,United States,Corporate
+104,CustomerCompany-104,Contact-104,City-15,United States,Consumer
+105,CustomerCompany-105,Contact-105,City-20,United States,Consumer
+106,CustomerCompany-106,Contact-106,City-26,United States,Home Office
+107,CustomerCompany-107,Contact-107,City-42,United States,Home Office
+108,CustomerCompany-108,Contact-108,City-44,United States,Home Office
+109,CustomerCompany-109,Contact-109,City-46,United States,Corporate
+110,CustomerCompany-110,Contact-110,City-1,United States,Consumer
+111,CustomerCompany-111,Contact-111,City-37,United States,Home Office
+112,CustomerCompany-112,Contact-112,City-20,United States,Corporate
+113,CustomerCompany-113,Contact-113,City-15,United States,Home Office
+114,CustomerCompany-114,Contact-114,City-20,United States,Home Office
+115,CustomerCompany-115,Contact-115,City-50,United States,Home Office
+116,CustomerCompany-116,Contact-116,City-31,United States,Consumer
+117,CustomerCompany-117,Contact-117,City-23,United States,Consumer
+118,CustomerCompany-118,Contact-118,City-33,United States,Consumer
+119,CustomerCompany-119,Contact-119,City-32,United States,Corporate
+120,CustomerCompany-120,Contact-120,City-13,United States,Home Office
+121,CustomerCompany-121,Contact-121,City-9,United States,Home Office
+122,CustomerCompany-122,Contact-122,City-45,United States,Consumer
+123,CustomerCompany-123,Contact-123,City-15,United States,Home Office
+124,CustomerCompany-124,Contact-124,City-16,United States,Corporate
+125,CustomerCompany-125,Contact-125,City-45,United States,Consumer
+126,CustomerCompany-126,Contact-126,City-44,United States,Home Office
+127,CustomerCompany-127,Contact-127,City-3,United States,Home Office
+128,CustomerCompany-128,Contact-128,City-18,United States,Corporate
+129,CustomerCompany-129,Contact-129,City-37,United States,Home Office
+130,CustomerCompany-130,Contact-130,City-16,United States,Consumer
+131,CustomerCompany-131,Contact-131,City-14,United States,Home Office
+132,CustomerCompany-132,Contact-132,City-46,United States,Home Office
+133,CustomerCompany-133,Contact-133,City-39,United States,Corporate
+134,CustomerCompany-134,Contact-134,City-16,United States,Consumer
+135,CustomerCompany-135,Contact-135,City-41,United States,Consumer
+136,CustomerCompany-136,Contact-136,City-34,United States,Consumer
+137,CustomerCompany-137,Contact-137,City-16,United States,Home Office
+138,CustomerCompany-138,Contact-138,City-43,United States,Consumer
+139,CustomerCompany-139,Contact-139,City-41,United States,Corporate
+140,CustomerCompany-140,Contact-140,City-43,United States,Home Office
+141,CustomerCompany-141,Contact-141,City-3,United States,Corporate
+142,CustomerCompany-142,Contact-142,City-5,United States,Corporate
+143,CustomerCompany-143,Contact-143,City-30,United States,Consumer
+144,CustomerCompany-144,Contact-144,City-3,United States,Consumer
+145,CustomerCompany-145,Contact-145,City-7,United States,Corporate
+146,CustomerCompany-146,Contact-146,City-11,United States,Home Office
+147,CustomerCompany-147,Contact-147,City-19,United States,Home Office
+148,CustomerCompany-148,Contact-148,City-31,United States,Home Office
+149,CustomerCompany-149,Contact-149,City-24,United States,Consumer
+150,CustomerCompany-150,Contact-150,City-14,United States,Corporate
+151,CustomerCompany-151,Contact-151,City-38,United States,Corporate
+152,CustomerCompany-152,Contact-152,City-50,United States,Consumer
+153,CustomerCompany-153,Contact-153,City-7,United States,Home Office
+154,CustomerCompany-154,Contact-154,City-14,United States,Consumer
+155,CustomerCompany-155,Contact-155,City-36,United States,Home Office
+156,CustomerCompany-156,Contact-156,City-12,United States,Consumer
+157,CustomerCompany-157,Contact-157,City-46,United States,Corporate
+158,CustomerCompany-158,Contact-158,City-2,United States,Home Office
+159,CustomerCompany-159,Contact-159,City-4,United States,Corporate
+160,CustomerCompany-160,Contact-160,City-4,United States,Corporate
+161,CustomerCompany-161,Contact-161,City-20,United States,Consumer
+162,CustomerCompany-162,Contact-162,City-50,United States,Corporate
+163,CustomerCompany-163,Contact-163,City-36,United States,Consumer
+164,CustomerCompany-164,Contact-164,City-32,United States,Corporate
+165,CustomerCompany-165,Contact-165,City-20,United States,Corporate
+166,CustomerCompany-166,Contact-166,City-39,United States,Consumer
+167,CustomerCompany-167,Contact-167,City-14,United States,Corporate
+168,CustomerCompany-168,Contact-168,City-23,United States,Consumer
+169,CustomerCompany-169,Contact-169,City-22,United States,Consumer
+170,CustomerCompany-170,Contact-170,City-12,United States,Home Office
+171,CustomerCompany-171,Contact-171,City-31,United States,Consumer
+172,CustomerCompany-172,Contact-172,City-10,United States,Consumer
+173,CustomerCompany-173,Contact-173,City-15,United States,Consumer
+174,CustomerCompany-174,Contact-174,City-46,United States,Home Office
+175,CustomerCompany-175,Contact-175,City-5,United States,Home Office
+176,CustomerCompany-176,Contact-176,City-32,United States,Home Office
+177,CustomerCompany-177,Contact-177,City-25,United States,Home Office
+178,CustomerCompany-178,Contact-178,City-18,United States,Corporate
+179,CustomerCompany-179,Contact-179,City-45,United States,Home Office
+180,CustomerCompany-180,Contact-180,City-29,United States,Corporate
+181,CustomerCompany-181,Contact-181,City-36,United States,Consumer
+182,CustomerCompany-182,Contact-182,City-28,United States,Consumer
+183,CustomerCompany-183,Contact-183,City-48,United States,Consumer
+184,CustomerCompany-184,Contact-184,City-19,United States,Home Office
+185,CustomerCompany-185,Contact-185,City-11,United States,Consumer
+186,CustomerCompany-186,Contact-186,City-45,United States,Corporate
+187,CustomerCompany-187,Contact-187,City-12,United States,Corporate
+188,CustomerCompany-188,Contact-188,City-26,United States,Corporate
+189,CustomerCompany-189,Contact-189,City-28,United States,Home Office
+190,CustomerCompany-190,Contact-190,City-27,United States,Corporate
+191,CustomerCompany-191,Contact-191,City-40,United States,Corporate
+192,CustomerCompany-192,Contact-192,City-46,United States,Corporate
+193,CustomerCompany-193,Contact-193,City-25,United States,Corporate
+194,CustomerCompany-194,Contact-194,City-14,United States,Corporate
+195,CustomerCompany-195,Contact-195,City-46,United States,Corporate
+196,CustomerCompany-196,Contact-196,City-47,United States,Home Office
+197,CustomerCompany-197,Contact-197,City-13,United States,Corporate
+198,CustomerCompany-198,Contact-198,City-45,United States,Consumer
+199,CustomerCompany-199,Contact-199,City-40,United States,Consumer
+200,CustomerCompany-200,Contact-200,City-5,United States,Corporate

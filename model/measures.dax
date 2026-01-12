@@ -1,0 +1,114 @@
+/* 
+  DAX Measures for AutoInsight
+  Best Practice: Create a separate table 'Key Measures' to hold these.
+*/
+
+/* ------------------------------------------------------------
+   1. Base Calculations
+   ------------------------------------------------------------ */
+Total Revenue = 
+    SUM(Orders[Revenue])
+    // Description: Total Sales Revenue after discounts.
+    // Format: Currency ($)
+
+Total Cost = 
+    SUM(Orders[TotalCost])
+    // Description: Total Cost of Goods Sold.
+    // Format: Currency ($)
+
+Total Profit = 
+    [Total Revenue] - [Total Cost]
+    // Description: Net Profit.
+    // Format: Currency ($)
+
+Profit Margin % = 
+    DIVIDE([Total Profit], [Total Revenue], 0)
+    // Description: Profitability ratio. 
+    // Format: Percentage (1 decimal)
+
+Total Orders = 
+    DISTINCTCOUNT(Orders[OrderID])
+    // Description: Count of unique orders.
+    // Format: Whole Number
+
+/* ------------------------------------------------------------
+   2. Time Intelligence (MoM, YoY)
+   ------------------------------------------------------------ */
+Revenue PM (Prior Month) = 
+    CALCULATE(
+        [Total Revenue], 
+        DATEADD(DateDimension[DateKey], -1, MONTH)
+    )
+
+Revenue MoM Growth % = 
+    DIVIDE(
+        [Total Revenue] - [Revenue PM], 
+        [Revenue PM], 
+        0
+    )
+    // Description: Month-over-Month Revenue Growth.
+    // Format: Percentage +/-
+
+Revenue PY (Prior Year) = 
+    CALCULATE(
+        [Total Revenue], 
+        SAMEPERIODLASTYEAR(DateDimension[DateKey])
+    )
+
+Revenue YoY Growth % = 
+    DIVIDE(
+        [Total Revenue] - [Revenue PY], 
+        [Revenue PY], 
+        0
+    )
+
+/* ------------------------------------------------------------
+   3. Advanced Analytics & Moving Averages
+   ------------------------------------------------------------ */
+Rolling 3-Month Average Revenue = 
+    CALCULATE(
+        [Total Revenue],
+        DATESINPERIOD(
+            DateDimension[DateKey],
+            LASTDATE(DateDimension[DateKey]),
+            -3,
+            MONTH
+        )
+    ) / 3
+
+Region Performance Index = 
+    VAR SiteRevenue = [Total Revenue]
+    VAR AllRegionsRevenue = CALCULATE([Total Revenue], ALL(Regions))
+    VAR AvgRevenue = DIVIDE(AllRegionsRevenue, DISTINCTCOUNT(Regions[RegionID]))
+    RETURN
+        DIVIDE(SiteRevenue, AvgRevenue, 0)
+    // Description: Index > 1 means region is outperforming the average.
+
+/* ------------------------------------------------------------
+   4. Targets & KPIs
+   ------------------------------------------------------------ */
+Target Revenue = 
+    [Revenue PY] * 1.10 
+    // Logic: Target is 10% growth over last year.
+
+KPI Status = 
+    IF(
+        [Total Revenue] >= [Target Revenue], 
+        1, -- Green/Good
+        IF(
+            [Total Revenue] >= [Target Revenue] * 0.9, 
+            0, -- Yellow/Warning
+            -1 -- Red/Bad
+        )
+    )
+
+/* ------------------------------------------------------------
+   5. Dynamic Titles (For Visuals)
+   ------------------------------------------------------------ */
+Selected Region Title = 
+    "Sales Performance for " & 
+    IF(
+        ISFILTERED(Regions[RegionName]), 
+        SELECTEDVALUE(Regions[RegionName]), 
+        "All Regions"
+    )

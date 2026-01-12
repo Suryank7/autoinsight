@@ -1,0 +1,21 @@
+EmployeeID,FirstName,LastName,Title,RegionID,HireDate
+1,EmployeeFirst1,EmployeeLast1,Sales Representative,6,2022-02-11
+2,EmployeeFirst2,EmployeeLast2,Sales Representative,5,2021-10-04
+3,EmployeeFirst3,EmployeeLast3,Sales Manager,5,2020-05-18
+4,EmployeeFirst4,EmployeeLast4,Sales Representative,3,2020-04-20
+5,EmployeeFirst5,EmployeeLast5,Sales Representative,6,2020-10-29
+6,EmployeeFirst6,EmployeeLast6,Sales Representative,4,2021-01-16
+7,EmployeeFirst7,EmployeeLast7,Sales Representative,3,2022-06-19
+8,EmployeeFirst8,EmployeeLast8,Sales Representative,3,2021-08-23
+9,EmployeeFirst9,EmployeeLast9,Sales Manager,5,2020-08-01
+10,EmployeeFirst10,EmployeeLast10,Sales Representative,3,2020-09-02
+11,EmployeeFirst11,EmployeeLast11,Sales Manager,6,2022-09-12
+12,EmployeeFirst12,EmployeeLast12,Sales Representative,2,2020-06-24
+13,EmployeeFirst13,EmployeeLast13,Sales Manager,3,2021-03-11
+14,EmployeeFirst14,EmployeeLast14,Sales Manager,1,2022-05-21
+15,EmployeeFirst15,EmployeeLast15,Regional Director,5,2021-07-05
+16,EmployeeFirst16,EmployeeLast16,Sales Representative,4,2021-05-12
+17,EmployeeFirst17,EmployeeLast17,Sales Manager,5,2021-11-17
+18,EmployeeFirst18,EmployeeLast18,Regional Director,1,2021-03-25
+19,EmployeeFirst19,EmployeeLast19,Sales Representative,2,2020-07-26
+20,EmployeeFirst20,EmployeeLast20,Sales Representative,1,2022-06-13
